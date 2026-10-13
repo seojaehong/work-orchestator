@@ -1,0 +1,30 @@
+{
+  "date": "2026-10-14",
+  "initialized_by": "blog-topic",
+  "topic_assignments": [
+    {
+      "agent": "blog-daily",
+      "slug": "daily-20261014-01"
+    },
+    {
+      "agent": "blog-guide",
+      "slug": "guide-20261014-01",
+      "cluster": "safety::health_exam",
+      "title": "특수건강진단 앞두고 벌어진 일 — 사업주가 건드리면 안 되는 선과 점검표",
+      "subtitle": "사건 사실관계부터 정확히: 노동부가 2026-10-12 DN오토모티브를 **업무방해 혐의로 경찰 수사 의뢰**했다. 아직 수사 단계이고 유죄가 확정된 것이 아니다 — 단정 표현 금지. 산안법 위반 68건 입건·송치와 과태료 4,620만원은 별개로 이미 처분된 사실이다 · 왜 업무방해인가 — 검진 결과를 조작하는 행위는 근로자 건강보호 조치 자체를 무력화한다",
+      "manual_override": true,
+      "manual_source": "2026-10-13 노동뉴스 — 노동부, DN오토모티브를 업무방해 혐의로 경찰 수사 의뢰. 울산공장에서 특수건강진단을 앞두고 혈중 중금속을 배출시키는 킬레이션 주사를 '비타민 주사'라 속여 투약했다는 의혹. 별도로 산업안전보건법 위반 68건 입건·송치, 과태료 4,620만원, 납 노출 공정 사용중지(4.21~5.7), 배터리 제조 동종 14곳 기획감독, 10.8 '납 노출 규명과 작업환경 개선위원회' 출범.",
+      "applied_by": "apply_manual_topics.py",
+      "applied_at": "2026-10-13T22:01:22.430590Z",
+      "seed_file": "/home/ubuntu/work-orchestrator/data/manual-topics/2026-10-14.json"
+    }
+  ],
+  "entries": [],
+  "manual_override": {
+    "date": "2026-10-14",
+    "applied_at": "2026-10-13T22:01:22.430611Z",
+    "seed_file": "/home/ubuntu/work-orchestrator/data/manual-topics/2026-10-14.json",
+    "agent": "blog-guide",
+    "title": "특수건강진단 앞두고 벌어진 일 — 사업주가 건드리면 안 되는 선과 점검표"
+  }
+}
