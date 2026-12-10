@@ -1,4 +1,9 @@
+# 🔴 2026-12-10 — 이 레포는 **PUBLIC** 이다. 종전엔 `.env` 한 줄만 막아서
+#   .env.bak-20260908 · .env.bak-20261104 · .env.custom-telegram · .env.openai
+#   네 개가 **무시되지 않고 있었다**(git check-ignore 로 확인). 671줄 미추적 상태에서
+#   누구든 `git add .` 한 번이면 공개 레포에 키가 올라간다. 이력에는 아직 없다.
 .env
+.env.*
 logs/
 runtime/cache/
 runtime/tmp/
